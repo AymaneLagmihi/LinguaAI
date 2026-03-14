@@ -23,6 +23,14 @@
       },
       "predictiveBackGestureEnabled": false
     },
+    "plugins": [
+      [
+        "expo-av",
+        {
+          "microphonePermission": "Allow LinguaAI to use your microphone to practice speaking."
+        }
+      ]
+    ],
     "web": {
       "favicon": "./assets/favicon.png"
     }
